@@ -207,7 +207,7 @@ AI/ML Enthusiast | Python Developer | Data Science | Open Source Learner
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Suryakanta311&theme=tokyo-night"/>
 
 </p>
 
