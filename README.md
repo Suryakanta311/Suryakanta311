@@ -14,7 +14,7 @@ AI/ML Enthusiast | Python Developer | Data Science | Open Source Learner
 
 
 
-<img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif">
+<img align="right" alt="Coding" width="350"  src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" style="position: relative; top: 30px;" alt="Description">
 
 ## 🚀 About Me
 
